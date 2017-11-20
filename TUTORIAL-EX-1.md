@@ -1,7 +1,7 @@
 MODELLAZIONE 3D DI UN FLACONE DI SAPONE
 
 Per iniziare la modellazione è utile far riferimento ad un'immagine dell'oggetto per le proporzioni. Ho aggiunto quindi un'immagine e sono partita da un solido, in questo caso un cilindro.  
-[cilindro](https://raw.githubusercontent.com/martaminazzo/labmod17_ex1/master/img/tutorial/1.partendo%20da%20un%20cilindro.png)
+[(https://raw.githubusercontent.com/martaminazzo/labmod17_ex1/master/img/tutorial/1.partendo%20da%20un%20cilindro.png)](cilindro)
 
 Ho posizionato il cilindro in corrispondenza dell'immagine per avere i riferimenti per modellare in modo più preciso possibile.   
 [posizione](https://raw.githubusercontent.com/martaminazzo/labmod17_ex1/master/img/tutorial/2.posizione%20cilindro.png)
